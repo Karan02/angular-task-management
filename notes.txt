@@ -1,0 +1,6 @@
+- ng generate component user
+- ng g c user
+- ng g c tasks/task --skip-tests
+
+
+Property binding & attribute binding
